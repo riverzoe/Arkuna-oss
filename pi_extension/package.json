@@ -1,0 +1,26 @@
+{
+  "name": "arkuna-pi-direct",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Direct Unix-socket Token-In/Token-Out (TITO) provider extension for Pi Coding Agent and Arkuna",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22.19.0"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-ai": "*",
+    "@earendil-works/pi-coding-agent": "*"
+  },
+  "peerDependenciesMeta": {
+    "@earendil-works/pi-ai": {
+      "optional": true
+    },
+    "@earendil-works/pi-coding-agent": {
+      "optional": true
+    }
+  },
+  "dependencies": {
+    "tokenizers": "^1.0.0"
+  }
+}

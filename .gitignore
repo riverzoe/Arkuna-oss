@@ -1,0 +1,77 @@
+# Build outputs
+build/
+bin/
+lib/
+*.o
+*.so
+*.a
+*.dylib
+*.dll
+*.exe
+
+# Model weights & binary dumps
+*.bin
+*.r9700bin
+*.arcunabin
+*.safetensors
+*.gguf
+*.pt
+*.pth
+data/
+/models/
+dumps/
+logs/
+
+# Node / TypeScript extensions
+node_modules/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+.pytest_cache/
+.venv/
+venv/
+ENV/
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Test outputs
+tests/dumps/
+tests/baseline_*.bin
+
+# Local agent / profiler / research artifacts
+.agents/
+.claude/
+.github/copilot-instructions.md
+.repowise/
+.rocprofv3/
+opencode.jsonc
+docs/research/
+*.log
+*.pi_arkuna_direct_*.json
+
